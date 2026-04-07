@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unifinity AI | Coming Soon</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        background-color: #020617;
+        font-family: 'JetBrains Mono', monospace;
+      }
+      
+      @keyframes glitch {
+        0% { clip-path: inset(80% 0 0 0); transform: translate(-5px, -5px); }
+        2.5% { clip-path: inset(15% 0 75% 0); transform: translate(8px, 3px); }
+        5% { clip-path: inset(70% 0 20% 0); transform: translate(-3px, -8px); }
+        7.5% { clip-path: inset(25% 0 65% 0); transform: translate(6px, 4px); }
+        10% { clip-path: inset(85% 0 5% 0); transform: translate(-7px, -2px); }
+        12.5% { clip-path: inset(5% 0 85% 0); transform: translate(4px, 7px); }
+        15% { clip-path: inset(60% 0 30% 0); transform: translate(-6px, -5px); }
+        17.5% { clip-path: inset(35% 0 55% 0); transform: translate(9px, 2px); }
+        20% { clip-path: inset(90% 0 0% 0); transform: translate(-4px, -9px); }
+        22.5% { clip-path: inset(20% 0 70% 0); transform: translate(5px, 6px); }
+        25% { clip-path: inset(75% 0 15% 0); transform: translate(-8px, -3px); }
+        27.5% { clip-path: inset(10% 0 80% 0); transform: translate(3px, 8px); }
+        30% { clip-path: inset(65% 0 25% 0); transform: translate(-5px, -6px); }
+        32.5% { clip-path: inset(40% 0 50% 0); transform: translate(7px, 4px); }
+        35% { clip-path: inset(95% 0 5% 0); transform: translate(-9px, -1px); }
+        37.5% { clip-path: inset(30% 0 60% 0); transform: translate(2px, 9px); }
+        40% { clip-path: inset(50% 0 40% 0); transform: translate(-4px, -7px); }
+        42.5% { clip-path: inset(12% 0 78% 0); transform: translate(8px, 3px); }
+        45% { clip-path: inset(88% 0 2% 0); transform: translate(-6px, -4px); }
+        47.5% { clip-path: inset(18% 0 72% 0); transform: translate(5px, 6px); }
+        50% { clip-path: inset(55% 0 35% 0); transform: translate(-7px, -2px); }
+        52.5% { clip-path: inset(8% 0 82% 0); transform: translate(4px, 8px); }
+        55% { clip-path: inset(72% 0 18% 0); transform: translate(-9px, -5px); }
+        57.5% { clip-path: inset(28% 0 62% 0); transform: translate(6px, 3px); }
+        60% { clip-path: inset(82% 0 8% 0); transform: translate(-3px, -8px); }
+        62.5% { clip-path: inset(22% 0 68% 0); transform: translate(9px, 2px); }
+        65% { clip-path: inset(68% 0 22% 0); transform: translate(-5px, -6px); }
+        67.5% { clip-path: inset(38% 0 52% 0); transform: translate(3px, 7px); }
+        70% { clip-path: inset(92% 0 8% 0); transform: translate(-8px, -3px); }
+        72.5% { clip-path: inset(14% 0 76% 0); transform: translate(5px, 5px); }
+        75% { clip-path: inset(58% 0 32% 0); transform: translate(-4px, -9px); }
+        77.5% { clip-path: inset(6% 0 84% 0); transform: translate(7px, 4px); }
+        80% { clip-path: inset(78% 0 12% 0); transform: translate(-6px, -2px); }
+        82.5% { clip-path: inset(26% 0 64% 0); transform: translate(2px, 8px); }
+        85% { clip-path: inset(62% 0 28% 0); transform: translate(-9px, -5px); }
+        87.5% { clip-path: inset(16% 0 74% 0); transform: translate(8px, 3px); }
+        90% { clip-path: inset(86% 0 4% 0); transform: translate(-3px, -7px); }
+        92.5% { clip-path: inset(32% 0 58% 0); transform: translate(6px, 6px); }
+        95% { clip-path: inset(74% 0 16% 0); transform: translate(-5px, -4px); }
+        97.5% { clip-path: inset(24% 0 66% 0); transform: translate(4px, 9px); }
+        100% { clip-path: inset(80% 0 0 0); transform: translate(-5px, -5px); }
+      }
+
+      @keyframes glitch2 {
+        0% { clip-path: inset(20% 0 60% 0); transform: translate(3px, 4px); }
+        3% { clip-path: inset(90% 0 10% 0); transform: translate(-4px, -6px); }
+        6% { clip-path: inset(45% 0 45% 0); transform: translate(7px, 2px); }
+        9% { clip-path: inset(5% 0 85% 0); transform: translate(-8px, -3px); }
+        12% { clip-path: inset(70% 0 20% 0); transform: translate(5px, 8px); }
+        15% { clip-path: inset(30% 0 60% 0); transform: translate(-2px, -5px); }
+        18% { clip-path: inset(85% 0 5% 0); transform: translate(9px, 3px); }
+        21% { clip-path: inset(15% 0 75% 0); transform: translate(-6px, -7px); }
+        24% { clip-path: inset(55% 0 35% 0); transform: translate(4px, 5px); }
+        27% { clip-path: inset(10% 0 80% 0); transform: translate(-7px, -2px); }
+        30% { clip-path: inset(75% 0 15% 0); transform: translate(3px, 9px); }
+        33% { clip-path: inset(40% 0 50% 0); transform: translate(-5px, -4px); }
+        36% { clip-path: inset(95% 0 5% 0); transform: translate(8px, 2px); }
+        39% { clip-path: inset(25% 0 65% 0); transform: translate(-3px, -8px); }
+        42% { clip-path: inset(60% 0 30% 0); transform: translate(6px, 4px); }
+        45% { clip-path: inset(8% 0 82% 0); transform: translate(-9px, -1px); }
+        48% { clip-path: inset(80% 0 10% 0); transform: translate(2px, 7px); }
+        51% { clip-path: inset(35% 0 55% 0); transform: translate(-4px, -6px); }
+        54% { clip-path: inset(88% 0 2% 0); transform: translate(7px, 3px); }
+        57% { clip-path: inset(18% 0 72% 0); transform: translate(-5px, -9px); }
+        60% { clip-path: inset(65% 0 25% 0); transform: translate(4px, 6px); }
+        63% { clip-path: inset(12% 0 78% 0); transform: translate(-8px, -2px); }
+        66% { clip-path: inset(72% 0 18% 0); transform: translate(9px, 5px); }
+        69% { clip-path: inset(28% 0 62% 0); transform: translate(-3px, -7px); }
+        72% { clip-path: inset(82% 0 8% 0); transform: translate(5px, 4px); }
+        75% { clip-path: inset(22% 0 68% 0); transform: translate(-6px, -8px); }
+        78% { clip-path: inset(68% 0 22% 0); transform: translate(3px, 9px); }
+        81% { clip-path: inset(38% 0 52% 0); transform: translate(-7px, -1px); }
+        84% { clip-path: inset(92% 0 8% 0); transform: translate(8px, 6px); }
+        87% { clip-path: inset(14% 0 76% 0); transform: translate(-4px, -5px); }
+        90% { clip-path: inset(58% 0 32% 0); transform: translate(6px, 2px); }
+        93% { clip-path: inset(6% 0 84% 0); transform: translate(-9px, -7px); }
+        96% { clip-path: inset(78% 0 12% 0); transform: translate(2px, 8px); }
+        100% { clip-path: inset(20% 0 60% 0); transform: translate(3px, 4px); }
+      }
+
+      @keyframes scanline {
+        0% { transform: translateY(-100%); }
+        100% { transform: translateY(100%); }
+      }
+
+      @keyframes flicker {
+        0% { opacity: 0.85; }
+        1.2% { opacity: 0.42; }
+        2.8% { opacity: 0.91; }
+        4.1% { opacity: 0.28; }
+        5.7% { opacity: 0.96; }
+        7.3% { opacity: 0.35; }
+        8.9% { opacity: 0.88; }
+        10.5% { opacity: 0.51; }
+        12.1% { opacity: 1; }
+        13.8% { opacity: 0.67; }
+        15.4% { opacity: 0.94; }
+        17.2% { opacity: 0.39; }
+        18.9% { opacity: 0.82; }
+        20.6% { opacity: 0.58; }
+        22.3% { opacity: 1; }
+        24.1% { opacity: 0.73; }
+        25.8% { opacity: 0.45; }
+        27.6% { opacity: 0.97; }
+        29.4% { opacity: 0.31; }
+        31.2% { opacity: 0.86; }
+        33.1% { opacity: 0.54; }
+        35% { opacity: 1; }
+        36.9% { opacity: 0.62; }
+        38.8% { opacity: 0.89; }
+        40.7% { opacity: 0.37; }
+        42.6% { opacity: 0.93; }
+        44.5% { opacity: 0.48; }
+        46.4% { opacity: 0.79; }
+        48.3% { opacity: 0.56; }
+        50.2% { opacity: 1; }
+        52.1% { opacity: 0.69; }
+        54% { opacity: 0.41; }
+        55.9% { opacity: 0.95; }
+        57.8% { opacity: 0.33; }
+        59.7% { opacity: 0.84; }
+        61.6% { opacity: 0.59; }
+        63.5% { opacity: 1; }
+        65.4% { opacity: 0.71; }
+        67.3% { opacity: 0.43; }
+        69.2% { opacity: 0.92; }
+        71.1% { opacity: 0.26; }
+        73% { opacity: 0.87; }
+        74.9% { opacity: 0.52; }
+        76.8% { opacity: 1; }
+        78.7% { opacity: 0.64; }
+        80.6% { opacity: 0.38; }
+        82.5% { opacity: 0.98; }
+        84.4% { opacity: 0.29; }
+        86.3% { opacity: 0.81; }
+        88.2% { opacity: 0.55; }
+        90.1% { opacity: 1; }
+        92% { opacity: 0.66; }
+        93.9% { opacity: 0.44; }
+        95.8% { opacity: 0.9; }
+        97.7% { opacity: 0.47; }
+        100% { opacity: 1; }
+      }
+
+      @keyframes rgb-split {
+        0% { text-shadow: -2px 0 #ff00c1, 2px 0 #00fff9; }
+        25% { text-shadow: -2px 0 #ff00c1, 2px 0 #00fff9; }
+        50% { text-shadow: 2px 0 #ff00c1, -2px 0 #00fff9; }
+        75% { text-shadow: -2px 0 #ff00c1, 2px 0 #00fff9; }
+        100% { text-shadow: 2px 0 #ff00c1, -2px 0 #00fff9; }
+      }
+
+      .glitch-hover:hover {
+        animation: glitch 0.25s cubic-bezier(.2, .4, .3, .9) both infinite;
+      }
+
+      .scanline-container::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+        background-size: 100% 2px, 3px 100%;
+        pointer-events: none;
+        z-index: 10;
+      }
+
+      .logo-glow {
+        filter: drop-shadow(0 0 15px rgba(34, 211, 238, 0.3));
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
