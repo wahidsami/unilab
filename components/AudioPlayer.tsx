@@ -224,11 +224,7 @@ const AudioPlayer: React.FC<AudioPlayerProps> = ({ onAudioReady }) => {
         />
       </div>
 
-      <audio ref={audioRef} loop preload="auto" autoPlay playsInline>
-        <source src="/bgmusic.ogg" type="audio/ogg; codecs=vorbis" />
-        <source src="/bgmusic.mp3" type="audio/mpeg" />
-        <source src="/bgmusic.wav" type="audio/wav" />
-      </audio>
+      <audio ref={audioRef} src="/bgmusic.ogg" loop preload="auto" autoPlay playsInline />
     </div>
   );
 };

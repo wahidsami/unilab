@@ -1,8 +1,7 @@
 /**
- * Writes public/bgmusic.wav — short ambient loop so the app has a valid source
- * when OGG/MP3 are missing. For production, prefer OGG (smaller, royalty-free):
- *   ffmpeg -y -i public/bgmusic.wav -c:a libvorbis -q:a 5 public/bgmusic.ogg
- * Or export bgmusic.ogg / bgmusic.mp3 from your DAW and drop into public/.
+ * Optional: writes public/bgmusic.wav for local testing only.
+ * Production background music: public/bgmusic.ogg (see AudioPlayer).
+ * Encode OGG: ffmpeg -i input.wav -c:a libvorbis -q:a 5 public/bgmusic.ogg
  */
 import fs from 'fs';
 import path from 'path';
